@@ -1,1 +1,1 @@
-hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#LV-Uxhost-HY2
+hy2://41edb44c8e@103.88.243.142:11592/?insecure=1&sni=srv-17e124.21freedom.net#RU-JSC-HY2
