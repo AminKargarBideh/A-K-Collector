@@ -1,1 +1,1 @@
-hysteria://198.200.57.142:22335?alpn=h3&auth_str=github.com%2FAlvin9999-newpac%2Ffanqiang&downmbps=55&obfsParam=&insecure=1&peer=bing.com&upmbps=11&udp=true#US-PEG-HYSTERIA
+hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#FR-Scaleway-HYSTERIA
