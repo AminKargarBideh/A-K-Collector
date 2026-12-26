@@ -1,8 +1,8 @@
-hysteria://137.175.82.41:25674?alpn=h3&auth=dongtaiwang.com&downmbps=20 Mbps&protocol=udp&insecure=1&upmbps=20 Mbps&peer=#US-PEG-HYSTERIA
 hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55&protocol=udp&insecure=1&upmbps=11&x_toolall-mihomo=true&udp=true#FR-Scaleway-HYSTERIA
-hysteria://137.175.82.41:25671?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#US-PEG-HYSTERIA
-hysteria://137.175.82.41:25672?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&upmbps=11 Mbps&peer=#US-PEG-HYSTERIA
-hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#FR-Scaleway-HYSTERIA
-hysteria://137.175.82.41:25673?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&upmbps=11 Mbps&peer=#US-PEG-HYSTERIA
 hysteria://137.175.82.41:45678?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#US-PEG-HYSTERIA
+hysteria://137.175.82.41:25673?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&upmbps=11 Mbps&peer=#US-PEG-HYSTERIA
+hysteria://137.175.82.41:25671?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#US-PEG-HYSTERIA
+hysteria://137.175.82.41:25674?alpn=h3&auth=dongtaiwang.com&downmbps=20 Mbps&protocol=udp&insecure=1&upmbps=20 Mbps&peer=#US-PEG-HYSTERIA
+hysteria://62.210.70.191:24667?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&peer=#FR-Scaleway-HYSTERIA
+hysteria://137.175.82.41:25672?alpn=h3&auth=dongtaiwang.com&downmbps=55 Mbps&protocol=udp&insecure=1&upmbps=11 Mbps&peer=#US-PEG-HYSTERIA
 hysteria://204.202.24.20:35678?alpn=h3&auth=dongtaiwang.com&downmbps=100&insecure=1&upmbps=100&x_toolall-mihomo=true&protocol=udp&udp=true#US-NTT-HYSTERIA
